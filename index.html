@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohith Gudimetla - Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #111827; /* Darker gray for text */
+        }
+        .container {
+            max-width: 8.5in;
+            min-height: 11in;
+            margin: auto;
+            padding: 1in;
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            transition: box-shadow 0.3s ease-in-out;
+        }
+        .container:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                background-color: #ffffff;
+            }
+            .container {
+                border: none;
+                padding: 0.5in;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container shadow-lg my-8">
+        <!-- Header: Name and Contact Info -->
+        <header class="text-center border-b border-gray-300 pb-6 mb-8">
+            <h1 class="text-4xl font-bold tracking-tight text-gray-900">Rohith Gudimetla</h1>
+            <p class="text-md mt-2 text-gray-600 space-x-4">
+                <a href="mailto:rgvmanikanta05@gmail.com" class="hover:underline">rgvmanikanta05@gmail.com</a>
+                <span>|</span>
+                <a href="https://github.com/Rohithgvmg" target="_blank" rel="noopener noreferrer" class="hover:underline">github.com/Rohithgvmg</a>
+                <span>|</span>
+                <a href="tel:+919553839449" class="hover:underline">+91 9553839449</a>
+            </p>
+        </header>
+
+        <main>
+            <!-- Skills Section -->
+            <section class="mb-8">
+                <h2 class="text-xl font-bold border-b-2 border-black pb-2 mb-4 tracking-widest uppercase">SKILLS</h2>
+                <div class="flex flex-col md:flex-row md:justify-between">
+                    <!-- Left Column -->
+                    <div>
+                        <div class="mb-4">
+                            <h3 class="font-semibold text-lg mb-2">Languages</h3>
+                            <p class="text-gray-700">Java, JavaScript, TypeScript, C++</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg mb-2">Databases & ORMs</h3>
+                            <p class="text-gray-700">MongoDB, PostgreSQL, Prisma</p>
+                        </div>
+                    </div>
+                    <!-- Right Column -->
+                    <div class="mt-4 md:mt-0">
+                         <div class="mb-4">
+                            <h3 class="font-semibold text-lg mb-2">Frameworks & Libraries</h3>
+                            <p class="text-gray-700">React, Next.js, Node.js, Express, Tailwind CSS</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg mb-2">Developer Tools</h3>
+                            <p class="text-gray-700">Git, Turborepo (Monorepo), VS Code</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section class="mb-8">
+                <h2 class="text-xl font-bold border-b-2 border-black pb-2 mb-4 tracking-widest uppercase">EDUCATION</h2>
+                <div>
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-xl font-semibold text-gray-900">Vellore Institute of Technology</h3>
+                        <p class="text-md font-medium text-gray-600">2023 – 2027 (Expected)</p>
+                    </div>
+                    <p class="text-lg italic text-gray-700">Bachelor of Technology in Computer Science & Engineering</p>
+                    <p class="text-md mt-1 text-gray-600">CGPA: 9.12 / 10.0</p>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="mb-8">
+                <h2 class="text-xl font-bold border-b-2 border-black pb-2 mb-4 tracking-widest uppercase">PROJECTS</h2>
+                <!-- Project 1 -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-xl font-semibold text-gray-900">Canvas-Sync</h3>
+                    </div>
+                    <p class="text-md font-semibold mt-1 text-gray-600">Tech Stack: <span class="font-normal">Next.js, TypeScript, Node.js, Prisma, Turborepo</span></p>
+                    <ul id="project-1-bullets" class="list-disc list-inside mt-2 space-y-2 text-gray-700">
+                        <li>Engineered a real-time, collaborative whiteboarding application enabling multiple users to draw and interact simultaneously.</li>
+                        <li>Architected the backend infrastructure using WebSockets for low-latency communication and a RESTful API for persistent data storage.</li>
+                        <li>Designed and implemented a suite of drawing tools, including a dynamic pencil, geometric shapes, and an eraser, to enhance user creativity.</li>
+                    </ul>
+                </div>
+                <!-- Project 2 -->
+                <div>
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-xl font-semibold text-gray-900">Multi-Threaded Web Server</h3>
+                    </div>
+                    <p class="text-md font-semibold mt-1 text-gray-600">Tech Stack: <span class="font-normal">Java</span></p>
+                    <ul id="project-2-bullets" class="list-disc list-inside mt-2 space-y-2 text-gray-700">
+                        <li>Implemented and compared three distinct server models in Java: single-threaded, multi-threaded, and a thread pool architecture.</li>
+                        <li>Conducted comprehensive performance benchmarking using JMeter to analyze and contrast the throughput and latency of each server implementation under load.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section>
+                <h2 class="text-xl font-bold border-b-2 border-black pb-2 mb-4 tracking-widest uppercase">CERTIFICATIONS</h2>
+                <div>
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-lg font-semibold text-gray-900">High Performance Coding - iamneo</h3>
+                        <p class="text-md font-medium text-gray-600">July 2024</p>
+                    </div>
+                    <p class="italic text-gray-600">Credential ID: 22dJ7DK3cL6aM4BjlBkl</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
